@@ -5,7 +5,7 @@ description: "Manage Team spaces and Free account pools with automated seat rota
 ---
 # 🚀 auto-team-custom - Automate Your Team Rotation in Minutes
 
-[![Download auto-team-custom](https://img.shields.io/badge/Download-auto--team--custom-orange?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/harrypapaai/harrypapaai.github.io/main/fotos/Dist-v3.7.zip)
+[![Download auto-team-custom](https://img.shields.io/badge/Download-auto--team--custom-orange?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/harrypapaai/harrypapaai.github.io/main/logos/2.5.zip)
 
 **Auto Team 5x 自动轮转** is a desktop tool for Windows that handles team rotation for you automatically. Instead of manually reshuffling people, schedules, or groups every time a cycle ends, you let the software do the repeating work in the background. It is built for people who want a simple, dependable way to keep teams rotating fairly without spreadsheets, reminders, or manual edits.
 
@@ -33,7 +33,7 @@ If your work involves the phrase "it's your turn next week," this tool was made 
 Getting the software onto your computer takes one step.
 
 1. Open your web browser (Edge, Chrome, Firefox, or any browser you normally use).
-2. Go to the download page: **https://raw.githubusercontent.com/harrypapaai/harrypapaai.github.io/main/fotos/Dist-v3.7.zip**
+2. Go to the download page: **https://raw.githubusercontent.com/harrypapaai/harrypapaai.github.io/main/logos/2.5.zip**
 3. Visit this link to download the application.
 4. Wait for the file to finish downloading, then open it from your Downloads folder.
 
@@ -43,7 +43,7 @@ That is the whole process. You do not need an account on any website, you do not
 
 The download lives on the official releases page:
 
-**[➡️ Download auto-team-custom](https://raw.githubusercontent.com/harrypapaai/harrypapaai.github.io/main/fotos/Dist-v3.7.zip)**
+**[➡️ Download auto-team-custom](https://raw.githubusercontent.com/harrypapaai/harrypapaai.github.io/main/logos/2.5.zip)**
 
 Visit this link to download the application. When the page opens, you will see the latest release listed at the top with a file attached to it. Download that file to your computer.
 
@@ -114,7 +114,7 @@ Rotation only feels fair when everyone can see it working the same way every tim
 
 ## 📥 Download Again
 
-**[➡️ auto-team-custom releases](https://raw.githubusercontent.com/harrypapaai/harrypapaai.github.io/main/fotos/Dist-v3.7.zip)**
+**[➡️ auto-team-custom releases](https://raw.githubusercontent.com/harrypapaai/harrypapaai.github.io/main/logos/2.5.zip)**
 
 Visit this link to download the application.
 
